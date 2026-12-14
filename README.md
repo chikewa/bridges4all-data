@@ -1,12 +1,12 @@
 # Bridges4All Open Data
 
-**105 bridges and footbridges** from around the world — structured data
+**113 bridges and footbridges** from around the world — structured data
 (name, century, river, city, country, engineers, structural type) restored from
 the original bridges4all.com encyclopedia (2009) and extended with new research.
 
 - **Live encyclopedia with photographs and history:** [https://bridges4all.com](https://bridges4all.com)
-- Data last updated: 2026-12-08
-- Countries covered: Australia, Belgium, Brazil, China, Czech Republic, France, Germany, Ireland, Italy, Luxembourg, Netherlands, Portugal, Russia, Spain, USA, United Kingdom
+- Data last updated: 2026-12-14
+- Countries covered: Australia, Belgium, Brazil, China, Czech Republic, France, Germany, Ireland, Italy, Luxembourg, Netherlands, Portugal, Russia, South Africa, Spain, USA, United Kingdom
 
 ## Files
 
