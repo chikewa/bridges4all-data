@@ -1,6 +1,6 @@
 # Bridges4All Open Data
 
-**113 bridges and footbridges** from around the world — structured data
+**117 bridges and footbridges** from around the world — structured data
 (name, century, river, city, country, engineers, structural type) restored from
 the original bridges4all.com encyclopedia (2009) and extended with new research.
 

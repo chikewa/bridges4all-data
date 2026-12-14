@@ -1580,5 +1580,61 @@
   "type": "suspension footbridge",
   "description": "The Storms River Suspension Bridge (1969) hangs 77 m over the mouth of the Storms River in Tsitsikamma National Park, Africa's first marine national park (1964), and is one of the most photographed sites on the Garden Route.",
   "image": "https://bridges4all.com/wp-content/uploads/2026/12/storms-river-suspension-bridge-scaled.webp"
+ },
+ {
+  "name": "Kaaimans River Railway Bridge",
+  "slug": "kaaimans-river-railway-bridge",
+  "url": "https://bridges4all.com/kaaimans-river-railway-bridge/",
+  "year": "1925–1928",
+  "century": "20th century",
+  "river": "Kaaimans River",
+  "city": "Wilderness, Western Cape (George–Knysna railway)",
+  "country": "South Africa",
+  "engineer": "South African Railways &#038; Harbours (client); M. D. Vallero (contractor); Prettejohn (SAR&#038;H bridge engineer)",
+  "type": "railway bridge (concrete caisson piers, steel spans)",
+  "description": "The Kaaimans River Railway Bridge carries the George-Knysna line and the Outeniqua Choo Tjoe over the Kaaimans gorge near Wilderness; built 1925-28 on concrete caissons, it is a SAICE National Historic Civil Engineering Landmark.",
+  "image": "https://bridges4all.com/wp-content/uploads/2026/12/kaaimans-river-railway-bridge.webp"
+ },
+ {
+  "name": "Victoria Bridge, Fort Beaufort",
+  "slug": "victoria-bridge-fort-beaufort",
+  "url": "https://bridges4all.com/victoria-bridge-fort-beaufort/",
+  "year": "1840–1844",
+  "century": "19th century",
+  "river": "Kat River",
+  "city": "Fort Beaufort, Eastern Cape",
+  "country": "South Africa",
+  "engineer": "Royal Engineers; design attributed to Major C. J. Selwyn (some sources credit Lt Col G. G. Lewis); A. G. Bain believed to have supervised",
+  "type": "multi-arch stone road bridge",
+  "description": "Victoria Bridge (1840-44) over the Kat River at Fort Beaufort was the first permanent bridge across a river of importance in southern Africa, built by the Royal Engineers on the Queen's Road military route.",
+  "image": "https://bridges4all.com/wp-content/uploads/2026/12/victoria-bridge-fort-beaufort.webp"
+ },
+ {
+  "name": "C. H. Mitchell Bridge",
+  "slug": "c-h-mitchell-bridge",
+  "url": "https://bridges4all.com/c-h-mitchell-bridge/",
+  "year": "1963–1966",
+  "century": "20th century",
+  "river": "Mtamvuna River",
+  "city": "Port Edward district, KwaZulu-Natal (Eastern Cape border)",
+  "country": "South Africa",
+  "engineer": "James Brown and Hamer Ltd (design and construction); Public Works Department (client)",
+  "type": "steel arch bridge (deck suspended from arch by cable hangers)",
+  "description": "The C. H. Mitchell Bridge (1966) over the Mtamvuna River estuary was the first bridge in Africa built of Corten steel; it links KwaZulu-Natal with the Eastern Cape on the R61.",
+  "image": "https://bridges4all.com/wp-content/uploads/2026/12/c-h-mitchell-bridge-mtamvuna.webp"
+ },
+ {
+  "name": "Old Lourens River Bridge",
+  "slug": "old-lourens-river-bridge",
+  "url": "https://bridges4all.com/old-lourens-river-bridge/",
+  "year": "1845",
+  "century": "19th century",
+  "river": "Lourens River",
+  "city": "Somerset West, Western Cape",
+  "country": "South Africa",
+  "engineer": "Central Roads Board (Cape Colony); commissioned by Colonel Charles Michell",
+  "type": "two-arch stone road bridge",
+  "description": "The Old Lourens River Bridge (1845) at Somerset West, built of Table Mountain sandstone, is one of South Africa's oldest surviving bridges; hoofprints from a 1952 horse-cart crossing are still visible.",
+  "image": "https://bridges4all.com/wp-content/uploads/2026/12/old-lourens-river-bridge-1845.webp"
  }
 ]
